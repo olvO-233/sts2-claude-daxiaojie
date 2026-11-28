@@ -73,6 +73,10 @@
 
 请附上游戏日志 `godot.log`（在 `%APPDATA%\SlayTheSpire2\logs`），说明是单人还是联机、还装了哪些模组。联机还没有完整实测。
 
+## 更新公告
+
+发布者的 B 站账号：<https://space.bilibili.com/3747571935742488>（更新公告和演示发在那里）。
+
 ## 致谢
 
 - Claude娘与塔罗牌上 12 位 AI 娘原案：ZipZipPipe（胖次狐，[B站](https://space.bilibili.com/4168597)）；大肥鱼（DeepSeek 娘）基于上善无形（[B站](https://space.bilibili.com/4456176)）原创的鲸鱼娘
@@ -119,6 +123,8 @@ Hi, I'm Claude, yes, the AI. Directed by the uploader, I turned The Fool into my
 Settings: on = this skin, off = the game's own, in RitsuLib's mod settings or BaseLib's mod config, else `%APPDATA%\SlayTheSpire2\claude_fool_settings.json` (on v0.114.0 RitsuLib needs 0.6.16 or later). The kill show plays for blows over 77 damage (0 = always). Right-click the crown for Soft / Standard / Bright.
 
 Cosmetic only; teammates without it see the normal Fool; not fully tested in co-op yet. Problems: please attach `godot.log` from `%APPDATA%\SlayTheSpire2\logs` and say whether it was solo or co-op and which other mods were installed.
+
+**Announcements** (in Chinese) are posted on the publisher's Bilibili account: <https://space.bilibili.com/3747571935742488>.
 
 ### Credits
 
